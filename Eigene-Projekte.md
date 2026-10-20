@@ -30,6 +30,7 @@ pio run -e esp32dev -t upload -t monitor
 | [`webserver-ota`](Projekt-webserver-ota)         | WLAN, Weboberfläche, JSON-API, mDNS, OTA-Update |
 | [`sensor-mqtt`](Projekt-sensor-mqtt)             | BME280 → MQTT, Home-Assistant-Discovery         |
 | [`matrix-demo`](Projekt-matrix-demo)             | Waveshare ESP32-S3-Matrix: Pixel-/Farbtest, Effekte |
+| [`wlan-matrix`](Projekt-wlan-matrix)             | WLAN-Ausleuchtung/Mesh-Knoten auf LED-Matrix + Weboberfläche, WiFiManager-Portal |
 
 Ein Projekt kopieren statt der Vorlage: `cp -r projects/webserver-ota projects/neu`.
 
