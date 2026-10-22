@@ -7,6 +7,7 @@
 - [Boards](Board-Vergleich)
 - [Eigene Projekte](Eigene-Projekte)
 - [Fehlerbehebung](Fehlerbehebung)
+- [WLAN-Analyse: zwei Gebäude mit Halle](WLAN-Analyse-zwei-Gebaeude-mit-Halle)
 
 **Boards**
 
@@ -27,3 +28,8 @@
 - [sensor-mqtt](Projekt-sensor-mqtt)
 - [webserver-ota](Projekt-webserver-ota)
 - [wlan-matrix](Projekt-wlan-matrix)
+- [wlan-sonde](Projekt-wlan-sonde)
+
+**Werkzeuge**
+
+- [wlan-analyse](Werkzeug-wlan-analyse)

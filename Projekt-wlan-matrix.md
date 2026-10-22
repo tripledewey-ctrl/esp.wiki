@@ -146,6 +146,9 @@ Neustart verbindet sich der ESP32 wieder mit dem Knoten, den der Router vorgibt.
 
 Weitere allgemeine Hilfe: [Fehlerbehebung](Fehlerbehebung).
 
+Für mehrere Messstellen, Dauermessung und einen Bericht mit Lageplan gibt es das
+[WLAN-Analyse-Modul](WLAN-Analyse-zwei-Gebaeude-mit-Halle) ([`wlan-sonde`](Projekt-wlan-sonde) + `tools/wlan-analyse`).
+
 ## Einordnung der Messwerte
 
 - Die Antenne eines ESP32-DevKits empfängt schlechter als ein Smartphone. Die Werte
