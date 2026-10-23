@@ -30,6 +30,7 @@ pio run -e esp32dev -t upload -t monitor
 | [`webserver-ota`](Projekt-webserver-ota)         | WLAN, Weboberfläche, JSON-API, mDNS, OTA-Update |
 | [`sensor-mqtt`](Projekt-sensor-mqtt)             | BME280 → MQTT, Home-Assistant-Discovery         |
 | [`matrix-demo`](Projekt-matrix-demo)             | Waveshare ESP32-S3-Matrix: Pixel-/Farbtest, Effekte |
+| [`oled-demo`](Projekt-oled-demo)                 | OLED-Boards (Heltec WiFi Kit 8, ESP32-C3 0,42″) und externes SSD1306: Rahmentest, Chip-Info, WLAN-Scan |
 | [`wlan-matrix`](Projekt-wlan-matrix)             | WLAN-Ausleuchtung/Mesh-Knoten auf LED-Matrix + Weboberfläche, WiFiManager-Portal |
 | [`wlan-sonde`](Projekt-wlan-sonde)               | WLAN-Analyse-Modul: Sonde, Begehung, Zentrale – Auswertung mit [`tools/wlan-analyse`](Werkzeug-wlan-analyse) |
 
